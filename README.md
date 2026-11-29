@@ -156,7 +156,7 @@ Please keep your database available until the interview. We may ask you to show 
 
 ## 6. The follow-up interview
 
-About **60–75 minutes**, together with two engineers:
+About **60–90 minutes**, together with two engineers:
 
 1. A short demo and walkthrough of your code (~10 min).
 2. Discussion of your decisions, tests and AI usage (~25 min).
