@@ -1,0 +1,15 @@
+{
+  "name": "mini-dbm-load-generator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Seeds the demo schema and generates realistic (and deliberately bad) workload for the Mini DBM home assignment.",
+  "scripts": {
+    "check": "node load.js check",
+    "seed": "node load.js seed",
+    "run": "node load.js run"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}
