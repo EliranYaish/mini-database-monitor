@@ -1,0 +1,26 @@
+spring:
+  main:
+    web-application-type: none   # no HTTP server: the UI reads Supabase directly
+    banner-mode: off
+
+collector:
+  poll-seconds: ${POLL_SECONDS:15}
+  # Platform-internal Supabase roles: their statements (PostgREST introspection, pooler auth, ...) are not ours.
+  ignored-roles:
+    - supabase_admin
+    - authenticator
+    - pgbouncer
+    - supabase_auth_admin
+    - supabase_storage_admin
+    - supabase_read_only_user
+    - dashboard_user
+    # Roles the Data API switches to when serving a request (e.g. this project's own UI reads).
+    - anon
+    - authenticated
+    - service_role
+  db:
+    host: ${DB_HOST:}
+    port: ${DB_PORT:5432}
+    name: ${DB_NAME:postgres}
+    user: ${DB_USER:}
+    password: ${DB_PASSWORD:}

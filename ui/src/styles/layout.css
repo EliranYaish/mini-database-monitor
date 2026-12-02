@@ -1,0 +1,11 @@
+/* Wide screens: the table scrolls on the left, the chart of the selected query stays on the right. */
+.layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; align-items: start; }
+.layout.has-detail { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
+.table-pane { max-height: calc(100vh - 150px); overflow: auto; border: 1px solid var(--line); border-radius: 8px; }
+.detail-pane { position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow: auto; }
+
+@media (max-width: 1000px) {
+  .layout.has-detail { grid-template-columns: 1fr; }
+  .table-pane { max-height: 50vh; }
+  .detail-pane { position: static; max-height: none; }
+}

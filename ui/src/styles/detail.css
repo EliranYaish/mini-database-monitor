@@ -1,0 +1,9 @@
+/* Detail panel of the selected query: SQL and chart. */
+.detail { padding: 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+.detail-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+
+.sql-block { position: relative; }
+.sql-full { margin: 0; padding: 12px; max-height: 170px; overflow: auto; white-space: pre-wrap; word-break: break-word; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; }
+.copy-button { position: absolute; top: 6px; right: 6px; padding: 2px 10px; font-size: 12px; }
+
+.chart { width: 100%; }
